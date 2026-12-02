@@ -246,8 +246,10 @@ article img.logo {
 
 /* Logo monochrome transparent : prend les couleurs de la page */
 article img.logo.logo-mono {
-    background: var(--fond);
-    filter: var(--logo-mono);
+    padding: 0;
+    background: none;
+    border: none;
+    filter: var(--logo-mono);   /* le filtre ne doit toucher que le logo : pas de fond ni de bordure ici */
 }
 
 /* Les icones SVG ont deja leur propre fond */
