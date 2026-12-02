@@ -12,4 +12,4 @@ Aucune dependance : site statique. Cloner le depot, puis ouvrir `index.html` dan
 
 - `index.html` : la page unique (presentation, projets, competences, contact).
 - `img/` : images de la page (a ajouter, voir CLAUDE.md).
-- `style.css` : feuille de style (a creer).
+- `style.css` : feuille de style sobre.

@@ -8,7 +8,8 @@ Portfolio personnel (developpeur web en formation). Site statique HTML/CSS, une 
 
 ## Etat
 - `index.html` : copie de l'exercice `Desktop\exo\Portfolio\portfolio.html` (UTF-8, accents corrects).
-- **Manquants** : `style.css` (le fichier d'origine dans `exo/` etait vide) et les images `img/avatar.jpg`, `img/Rhums.jpg`, `img/images.png`, `img/Rolling_straw.gif` (jamais presentes dans l'exercice).
+- `style.css` : style sobre (variables CSS, en-tete fixe, cartes projets, competences en pastilles, responsive).
+- **Manquants** : les images `img/avatar.jpg`, `img/Rhums.jpg`, `img/images.png`, `img/Rolling_straw.gif` (jamais presentes dans l'exercice).
 - Liens "Voir le projet" encore vides (`#`). Adresse mail du footer a remplacer.
 - A venir : ajouter les projets reels (dje_rhums, pedal-compensation) en restant general, sans donnees de sante perso.
 
