@@ -254,11 +254,45 @@ article p {
     color: var(--discret);
 }
 
-/* La ligne de technos (dernier paragraphe de la carte pedal-compensation) */
-article p:last-of-type:not(:first-of-type) {
+/* Ligne de technos */
+article p.technos {
     font-family: var(--mono);
     font-size: 0.85rem;
     color: var(--accent);
+}
+
+/* Liens vers les projets disponibles */
+article p.liens {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem 1.5rem;
+    margin: 0.4rem 0 0;
+}
+
+article p.liens a {
+    font-weight: 600;
+}
+
+/* Message pour les projets pas encore accessibles */
+article p.statut {
+    margin: 0.4rem 0 0;
+    padding: 0.5rem 0.8rem;
+    font-size: 0.9rem;
+    color: var(--texte);
+    background: var(--lueur);
+    border-left: 3px solid var(--accent);
+    border-radius: 4px;
+}
+
+/* Texte lisible par les lecteurs d'ecran uniquement */
+.sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
 }
 
 /* Competences */
