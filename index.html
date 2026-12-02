@@ -3,80 +3,110 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfolio de Jérôme Delacoudre, développeur web en formation : parcours, projets et compétences.">
     <link rel="stylesheet" href="style.css">
-    <title>Portfolio</title>
+    <title>Jérôme Delacoudre – Portfolio</title>
 </head>
-<body>
+<body id="top">
     <a class="skip" href="#presentation">Aller au contenu</a>
     <header>
-        <a href="#top">Djé</a>
-        <nav>
-            <a href="#presentation">présentation</a>
-            <a href="#projets">projets</a>
-            <a href="#competences">compétences</a>
+        <a class="marque" href="#top">Djé</a>
+        <nav aria-label="Navigation principale">
+            <a href="#presentation">Présentation</a>
+            <a href="#parcours">Parcours</a>
+            <a href="#projets">Projets</a>
+            <a href="#competences">Compétences</a>
+            <a href="#end">Contact</a>
         </nav>
     </header>
 
     <main>
         <section id="presentation">
-            <h1>Jérôme Delacoudre, développeur web en formation</h1>
-                <p>
-                    Actuellement en reconversion professionnelle, j'envisage le métier de développeur ia, en passant par une courte mais intensive formation en dev !
-                </p>
-                <img class="avatar" src="img/avatar.png" alt="Smiley avec un casque audio en guise de sourire : music addict">
-                <p>One good thing about music, when it hits you feel no pain! So hit me with music!! (Bob Marley)</p>
-                <!-- oui je t'ai ajouté une citation en relation à la description de l'image qui te donne une idée de mon état d'esprit ;p -->
-                 <a href="#end">Me contacter</a>
+            <img class="avatar" src="img/avatar.png" alt="Smiley avec un casque audio en guise de sourire : music addict">
+            <h1>Jérôme Delacoudre <span>Développeur web en formation</span></h1>
+            <p>
+                Actuellement en reconversion professionnelle, j'envisage le métier de développeur IA, en passant par une courte mais intensive formation en développement web.
+            </p>
+            <blockquote>
+                <p>One good thing about music, when it hits you feel no pain! So hit me with music!!</p>
+                <footer>Bob Marley</footer>
+            </blockquote>
+            <p><a class="bouton" href="#end">Me contacter</a></p>
         </section>
+
+        <section id="parcours">
+            <h2>Parcours</h2>
+            <ol class="parcours">
+                <li>
+                    <h3>DAEU A</h3>
+                    <p>Diplôme d'accès aux études universitaires, option littéraire.</p>
+                </li>
+                <li>
+                    <h3>Licence LLCER, anglais</h3>
+                    <p>Première année : langues, littératures et civilisations étrangères et régionales.</p>
+                </li>
+                <li>
+                    <h3>Formation de développeur web</h3>
+                    <p>Reconversion professionnelle : HTML, CSS, Git, Python, puis création de sites dynamiques avec Wagtail.</p>
+                </li>
+            </ol>
+        </section>
+
         <section id="projets">
-                <h2>projets</h2>
-                <article>
-                    <h3>site de ventes en ligne (Rhums)</h3>
-                    <img class="logo logo-mono" src="img/rhums.png" alt="Logo DJE Rhums : silhouette barbue dans un cercle">
-                    <p>Projet de vente de mes Rhums arrangés maison</p>
-                    <p class="liens"><a href="https://github.com/Solcar33/djerhums">Voir le code sur GitHub<span class="sr-only"> (projet Rhums)</span></a></p>
-                </article>
-                <article>
-                    <h3>pedal-compensation : coach vélo bienveillant</h3>
-                    <img class="logo" src="img/pedal.svg" alt="Icône de pédalier">
-                    <p>Application web installable (PWA) qui transforme les pas du jour en minutes de vélo d'appartement à faire, avec un ton encourageant. Séance guidée avec minuteur, bips, vibrations et annonce vocale des niveaux, historique et fonctionnement hors ligne. Prochaine étape : une version Android native en Kotlin.</p>
-                    <p class="technos">HTML, CSS, JavaScript, PWA (service worker)</p>
-                    <p class="statut">Projet encore en développement : il n'est pas accessible pour le moment.</p>
-                </article>
-                <article>
-                    <h3>artist-discovery : découverte d'artistes chaque semaine</h3>
-                    <img class="logo" src="img/spotify.svg" alt="Icône musique">
-                    <p>Chaque semaine, trois artistes à découvrir à partir de mon historique d'écoute, publiés sous forme de page de blog. Les données viennent de Last.fm, MusicBrainz et Wikipedia, et les pages sont générées automatiquement avec Jinja2 et GitHub Actions.</p>
-                    <p class="technos">Python, Jinja2, GitHub Actions, GitHub Pages</p>
-                    <p class="liens">
-                        <a href="https://solcar33.github.io/artist-discovery/">Voir le site<span class="sr-only"> (artist-discovery)</span></a>
-                        <a href="https://github.com/Solcar33/artist-discovery">Voir le code sur GitHub<span class="sr-only"> (artist-discovery)</span></a>
-                    </p>
-                </article>
-                <article>
-                    <h3>site du Fléchettes Club de Montesquieu (FCM)</h3>
-                    <img class="logo" src="img/fcm.jpg" alt="Logo du Fléchettes Club de Montesquieu : un cercle violet et noir avec les lettres FCM et une fléchette">
-                    <p>Site de présentation de mon club de fléchettes, réalisé en exercice : accueil, entraînements, tournois, communauté et formulaire de contact. Charte aux couleurs du club (noir, violet, blanc).</p>
-                    <p class="technos">HTML, CSS</p>
-                    <p class="statut">Projet encore en développement : il n'est pas accessible pour le moment.</p>
-                </article>
+            <h2>Projets</h2>
+            <article>
+                <h3>Site de vente en ligne (Rhums)</h3>
+                <img class="logo logo-mono" src="img/rhums.png" alt="Logo DJE Rhums : silhouette barbue dans un cercle">
+                <p>Projet de vente de mes rhums arrangés maison.</p>
+                <p class="liens"><a href="https://github.com/Solcar33/djerhums">Voir le code sur GitHub<span class="sr-only"> (projet Rhums)</span></a></p>
+            </article>
+            <article>
+                <h3>pedal-compensation : coach vélo bienveillant</h3>
+                <img class="logo" src="img/pedal.svg" alt="Icône de pédalier">
+                <p>Application web installable (PWA) qui transforme les pas du jour en minutes de vélo d'appartement à faire, avec un ton encourageant. Séance guidée avec minuteur, bips, vibrations et annonce vocale des niveaux, historique et fonctionnement hors ligne. Prochaine étape : une version Android native en Kotlin.</p>
+                <p class="technos">HTML, CSS, JavaScript, PWA (service worker)</p>
+                <p class="statut">Projet encore en développement : il n'est pas accessible pour le moment.</p>
+            </article>
+            <article>
+                <h3>artist-discovery : découverte d'artistes chaque semaine</h3>
+                <img class="logo" src="img/spotify.svg" alt="Icône musique">
+                <p>Chaque semaine, trois artistes à découvrir à partir de mon historique d'écoute, publiés sous forme de page de blog. Les données viennent de Last.fm, MusicBrainz et Wikipedia, et les pages sont générées automatiquement avec Jinja2 et GitHub Actions.</p>
+                <p class="technos">Python, Jinja2, GitHub Actions, GitHub Pages</p>
+                <p class="liens">
+                    <a href="https://solcar33.github.io/artist-discovery/">Voir le site<span class="sr-only"> (artist-discovery)</span></a>
+                    <a href="https://github.com/Solcar33/artist-discovery">Voir le code sur GitHub<span class="sr-only"> (artist-discovery)</span></a>
+                </p>
+            </article>
+            <article>
+                <h3>Site du Fléchettes Club de Montesquieu (FCM)</h3>
+                <img class="logo" src="img/fcm.jpg" alt="Logo du Fléchettes Club de Montesquieu : un cercle violet et noir avec les lettres FCM et une fléchette">
+                <p>Site de présentation de mon club de fléchettes, réalisé en exercice : accueil, entraînements, tournois, communauté et formulaire de contact. Charte aux couleurs du club (noir, violet, blanc).</p>
+                <p class="technos">HTML, CSS</p>
+                <p class="statut">Projet encore en développement : il n'est pas accessible pour le moment.</p>
+            </article>
         </section>
+
         <section id="competences">
-                <h2>compétences</h2>
-                <ul>
-                    <li>HTML</li>
-                    <li>CSS</li>
-                    <li>Git</li>
-                    <li>Python</li>
-                    <li>Ligne de commande (Terminal)</li>
-                </ul>
+            <h2>Compétences</h2>
+            <ul>
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>JavaScript</li>
+                <li>Python</li>
+                <li>Wagtail</li>
+                <li>Git et GitHub</li>
+                <li>Ligne de commande (terminal)</li>
+            </ul>
         </section>
     </main>
+
     <footer id="end">
-        <a href="mailto:Djé@cherchemonmail.com">@ Ecrire un mail @</a>
-        <a href="https://github.com/Solcar33">@ Mon github @</a>
-        <a href="https://www.linkedin.com/in/jerome-delacoudre-b81718445/">@ Mon linkedin @</a>
-        <p>&copy; 2026 Djé Djé</p>
+        <nav aria-label="Contact et réseaux">
+            <a href="mailto:Djé@cherchemonmail.com">Écrire un mail</a>
+            <a href="https://github.com/Solcar33">GitHub</a>
+            <a href="https://www.linkedin.com/in/jerome-delacoudre-b81718445/">LinkedIn</a>
+        </nav>
+        <p>&copy; 2026 Jérôme Delacoudre</p>
     </footer>
 </body>
 

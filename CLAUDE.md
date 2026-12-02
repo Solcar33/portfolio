@@ -8,7 +8,8 @@ Portfolio personnel (developpeur web en formation). Site statique HTML/CSS, une 
 
 ## Etat
 - `index.html` : copie de l'exercice `Desktop\exo\Portfolio\portfolio.html` (UTF-8, accents corrects).
-- `style.css` : style sobre (variables CSS, en-tete fixe, cartes projets, competences en pastilles, responsive).
+- `style.css` : style sobre a tonalite gothique (serifs, petites capitales, double filets, losanges), theme sombre par defaut et clair "parchemin/bordeaux" selon le systeme, accessible (contrastes AA, focus visible, lien d'evitement).
+- Sections : presentation, parcours (DAEU A, L1 LLCER anglais, formation dev web : a confirmer avec l'utilisateur), projets, competences, contact.
 - Section projets : 4 projets (rhums, pedal-compensation, artist-discovery, FCM). Liens GitHub pour ceux qui ont un depot public ; message "en developpement" pour les autres (pedal-compensation, FCM).
 - Images dans `img/` : logos des projets, `avatar.png` (smiley casque, recolore aux couleurs du site). Le logo rhums est un PNG transparent teinte par CSS selon le theme.
 - `avatar/` (non commite) : avatars exportes pour les reseaux sociaux.
