@@ -9,9 +9,10 @@ Portfolio personnel (developpeur web en formation). Site statique HTML/CSS, une 
 ## Etat
 - `index.html` : copie de l'exercice `Desktop\exo\Portfolio\portfolio.html` (UTF-8, accents corrects).
 - `style.css` : style sobre (variables CSS, en-tete fixe, cartes projets, competences en pastilles, responsive).
-- **Manquants** : les images `img/avatar.jpg`, `img/Rhums.jpg`, `img/images.png`, `img/Rolling_straw.gif` (jamais presentes dans l'exercice).
-- Liens "Voir le projet" encore vides (`#`). Adresse mail du footer a remplacer.
-- A venir : ajouter les projets reels (dje_rhums, pedal-compensation) en restant general, sans donnees de sante perso.
+- Section projets : 4 projets (rhums, pedal-compensation, artist-discovery, FCM). Liens GitHub pour ceux qui ont un depot public ; message "en developpement" pour les autres (pedal-compensation, FCM).
+- Images dans `img/` : logos des projets, `avatar.png` (smiley casque, recolore aux couleurs du site). Le logo rhums est un PNG transparent teinte par CSS selon le theme.
+- `avatar/` (non commite) : avatars exportes pour les reseaux sociaux.
+- A faire : adresse mail du footer a remplacer ; lien vers un site FCM / pedal-compensation si un jour ils sont en ligne.
 
 ## Regles
 - Ne jamais committer de secrets ni de donnees personnelles sensibles.

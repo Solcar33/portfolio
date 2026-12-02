@@ -183,6 +183,11 @@ img {
     background: radial-gradient(ellipse at top left, var(--lueur), transparent 60%);
 }
 
+#presentation img.avatar {
+    border-radius: 50%;
+    border: none;
+}
+
 #presentation img {
     display: block;
     max-width: 160px;
