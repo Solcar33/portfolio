@@ -5,3 +5,7 @@ node_modules/
 __pycache__/
 .DS_Store
 Thumbs.db
+
+# CV et avatars : contiennent des donnees personnelles, restent en local
+cv/
+avatar/
