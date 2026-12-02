@@ -321,6 +321,14 @@ blockquote footer::before {
     color: var(--discret);
 }
 
+.parcours .periode {
+    margin-bottom: 0.2rem;
+    font-size: 0.9rem;
+    font-variant: small-caps;
+    letter-spacing: 0.08em;
+    color: var(--accent);
+}
+
 /* Projets : cartes a double cadre */
 article {
     position: relative;
