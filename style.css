@@ -249,12 +249,12 @@ article img.logo {
     border-radius: 12px;
 }
 
-/* Logo monochrome transparent : prend les couleurs de la page */
+/* Icone rhums : tuile PNG ambre sur fond sombre, comme les icones SVG */
 article img.logo.logo-mono {
     padding: 0;
     background: none;
     border: none;
-    filter: var(--logo-mono);   /* le filtre ne doit toucher que le logo : pas de fond ni de bordure ici */
+    border-radius: 0;           /* la tuile PNG a deja ses coins arrondis */
 }
 
 /* Les icones SVG ont deja leur propre fond */
