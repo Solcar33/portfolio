@@ -109,12 +109,6 @@ body > header {
     text-decoration: none;
 }
 
-.marque::before {
-    content: "\2020\00a0" / "";   /* dague decorative */
-    color: var(--accent);
-    font-size: 0.8em;
-}
-
 body > header nav {
     display: flex;
     flex-wrap: wrap;
