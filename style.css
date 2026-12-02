@@ -10,6 +10,7 @@
     --accent: #f0a64a;        /* ambre, clin d'oeil aux rhums */
     --sur-accent: #0f1115;    /* texte pose sur un fond accent */
     --lueur: rgba(240, 166, 74, 0.12);
+    --logo-mono: invert(1);   /* logo noir -> clair sur fond sombre */
     --mono: ui-monospace, "Cascadia Code", "Fira Code", Consolas, monospace;
 }
 
@@ -23,6 +24,7 @@
         --accent: #9a5a00;
         --sur-accent: #ffffff;
         --lueur: rgba(154, 90, 0, 0.08);
+        --logo-mono: none;
     }
 }
 
@@ -240,6 +242,12 @@ article img.logo {
     background: #fff;
     border: 1px solid var(--bordure);
     border-radius: 12px;
+}
+
+/* Logo monochrome transparent : prend les couleurs de la page */
+article img.logo.logo-mono {
+    background: var(--fond);
+    filter: var(--logo-mono);
 }
 
 /* Les icones SVG ont deja leur propre fond */
